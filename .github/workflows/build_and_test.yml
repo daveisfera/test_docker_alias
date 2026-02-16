@@ -18,7 +18,7 @@ jobs:
         uses: docker/setup-buildx-action@v3.11.1
 
       - name: Build and Push
-        uses: docker/build-push-action@v6.18.0
+        uses: docker/build-push-action@v6.19.2
         with:
           tags: test_docker_alias:local
           load: true
